@@ -13,11 +13,11 @@ This project looks at e-commerce order data to understand sales performance. It 
 
 ## Tools used
 
-- Python
-- Pandas
-- Matplotlib
-- SQL (MySQL)
-- Power BI (dashboard design and DAX measures)
+- **Python** – to analyse the sales data.
+- **Pandas** – to read and work with the data in tables.
+- **Matplotlib** – to create charts.
+- **MySQL** – to write SQL queries and summarise sales.
+- **Power BI** – for the sales dashboard.
 
 ## Dataset
 
