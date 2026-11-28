@@ -1,6 +1,6 @@
 # Ecommerce Sales Analysis
 
-A beginner-friendly data analysis project using Python, Pandas and SQL.
+A beginner-friendly e-commerce sales analysis project using Python, Pandas, SQL and Power BI.
 
 ## About the project
 
@@ -17,6 +17,7 @@ This project looks at e-commerce order data to understand sales performance. It 
 - Pandas
 - Matplotlib
 - SQL (MySQL)
+- Power BI (dashboard design and DAX measures)
 
 ## Dataset
 
@@ -51,6 +52,10 @@ The script prints basic sales summaries and saves a monthly revenue chart in the
 ## SQL
 
 Open `sql/sales_analysis.sql` in MySQL Workbench after creating a table named `ecommerce_sales` with the columns used in the queries.
+
+## Power BI
+
+Power BI is included for the dashboard part of this project. The report plan covers two pages: **Sales Overview** (revenue, orders, average order value and monthly trends) and **Product & Country Analysis** (product performance and country-wise revenue). The DAX measures and page layout are available in the `powerbi/` folder.
 
 ## Notes
 
