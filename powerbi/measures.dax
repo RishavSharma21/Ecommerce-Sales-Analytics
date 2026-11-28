@@ -1,0 +1,19 @@
+-- Create these measures in the ecommerce_sales table.
+
+Total Revenue =
+SUM(ecommerce_sales[Revenue])
+
+Total Orders =
+DISTINCTCOUNT(ecommerce_sales[Order_ID])
+
+Units Sold =
+SUM(ecommerce_sales[Quantity])
+
+Average Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Total Customers =
+DISTINCTCOUNT(ecommerce_sales[Customer_ID])
+
+Average Discount =
+AVERAGE(ecommerce_sales[Discount])
