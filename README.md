@@ -21,9 +21,9 @@ This project looks at e-commerce order data to understand sales performance. It 
 
 ## Dataset
 
-The original project I studied uses an e-commerce dataset with 5,000 order records and columns for order date, platform, customer, product, price, quantity, discount, revenue and country.
+This repository includes a small **synthetic sample dataset (30 rows)** so you can run the Python and SQL examples. It is for practice and demonstration; it is not the original project's 5,000-row dataset. The columns represent order date, platform, customer, product, price, quantity, discount, revenue and country.
 
-The dataset file is not included in this repository because the original repository did not provide a data-reuse licence. To run the Python analysis, place a permitted copy of the CSV at:
+For your own analysis, you can replace it with a dataset you have permission to use at:
 
 `data/ecommerce_sales.csv`
 
@@ -51,7 +51,7 @@ The script prints basic sales summaries and saves a monthly revenue chart in the
 
 ## SQL
 
-Open `sql/sales_analysis.sql` in MySQL Workbench after creating a table named `ecommerce_sales` with the columns used in the queries.
+First run `sql/create_table.sql` in MySQL Workbench, then import `data/ecommerce_sales.csv` into the `ecommerce_sales` table. After that, run `sql/sales_analysis.sql`.
 
 ## Power BI
 
@@ -65,4 +65,4 @@ Power BI is included for the dashboard part of this project. The report plan cov
 
 ## Reference
 
-The project idea and dataset structure were studied from [E-Commerce Sales Analytics by Deepak Kumar Sah](https://github.com/deepak-kumar-sah/E-Commerce-Sales-Analytics). The original repository did not include a licence file, so its source code and dataset have not been copied here.
+The project idea and dataset structure were studied from [E-Commerce Sales Analytics by Deepak Kumar Sah](https://github.com/deepak-kumar-sah/E-Commerce-Sales-Analytics). The sample CSV in this repository was generated for practice. The original repository is credited for the project idea and dataset structure; its source code and dataset have not been copied here.
