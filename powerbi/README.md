@@ -4,7 +4,7 @@ This folder contains the starter files and steps for building the dashboard in P
 
 ## Before you start
 
-1. Get a permitted copy of `ecommerce_sales.csv`.
+1. Use the sample `data/ecommerce_sales.csv` included in this repository, or use another dataset you have permission to use.
 2. Open Power BI Desktop.
 3. Select **Get Data → Text/CSV** and choose the CSV from your local `data` folder.
 4. Select **Transform Data** and check the data types:
@@ -29,4 +29,4 @@ This folder contains the starter files and steps for building the dashboard in P
 
 Save the report as `Ecommerce_Sales_Dashboard.pbix` in this folder.
 
-The PBIX file is not included yet because it must be created and saved from Power BI Desktop using an authorised local dataset.
+The `.pbix` report is not included in this repository. Create and save it from Power BI Desktop after importing the sample CSV.
